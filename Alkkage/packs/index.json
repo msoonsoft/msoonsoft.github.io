@@ -1,0 +1,103 @@
+{
+ "builtAt": "2026-11-29T09:29:24.722Z",
+ "versionCode": 1,
+ "packs": {
+  "mugunghwa": {
+   "ver": 1,
+   "zip": "mugunghwa-v1-0396e549.zip",
+   "sha256": "0396e549eefb5d407b89e026944d4b3325ceecb637055dc778bb60c23277c201",
+   "bytes": 252021,
+   "fp": "b9f507df",
+   "ph": "87724bfd",
+   "minApp": 1
+  },
+  "landconnect": {
+   "ver": 1,
+   "zip": "landconnect-v1-7128596c.zip",
+   "sha256": "7128596c5756dbcd61dfb815a2ca7739fc13bababc6b0b8d38f7d7d7b390b628",
+   "bytes": 64928,
+   "fp": "43f56196",
+   "minApp": 1
+  },
+  "landfreeze": {
+   "ver": 1,
+   "zip": "landfreeze-v1-923838e5.zip",
+   "sha256": "923838e5c758d6b04cd89ef1489b5dfd2be89227a47cc65adb062e25f0dae0dc",
+   "bytes": 773754,
+   "fp": "faaac832",
+   "minApp": 1
+  },
+  "ddakjislam": {
+   "ver": 1,
+   "zip": "ddakjislam-v1-7c2b4621.zip",
+   "sha256": "7c2b4621abeabe6ab1765982b3e40595494ca2ab12b992bfc493d933e737aefd",
+   "bytes": 229764,
+   "fp": "964da996",
+   "minApp": 1
+  },
+  "ddakjiwind": {
+   "ver": 1,
+   "zip": "ddakjiwind-v1-d1c9581b.zip",
+   "sha256": "d1c9581b33daf29e9b549f56dd55e3239d510201661e39d88be0da11f62ca16d",
+   "bytes": 293694,
+   "fp": "d7eb7294",
+   "minApp": 1
+  },
+  "ddakjichim": {
+   "ver": 1,
+   "zip": "ddakjichim-v1-63376341.zip",
+   "sha256": "633763419a8e8698886903f82ced4b78d6a2cfa78881d4f5d37356f3c87318e0",
+   "bytes": 278166,
+   "fp": "9baf0aed",
+   "minApp": 1
+  },
+  "landchimfall": {
+   "ver": 1,
+   "zip": "landchimfall-v1-dcd508cf.zip",
+   "sha256": "dcd508cf3e21034a21697762ff4f52a8e38945328017f4ebf9a40e5bfd14a9ec",
+   "bytes": 290070,
+   "fp": "73271ff2",
+   "minApp": 1
+  },
+  "dakssaum": {
+   "ver": 1,
+   "zip": "dakssaum-v1-307fd0f0.zip",
+   "sha256": "307fd0f04814dd94295db6725804f7793b68e8cd5ec1d5c34ef2b5d286716b50",
+   "bytes": 589396,
+   "fp": "396397f2",
+   "minApp": 1
+  },
+  "pillowfight": {
+   "ver": 1,
+   "zip": "pillowfight-v1-a89d503e.zip",
+   "sha256": "a89d503e8af042d5f16746f85612927df0a8d7618e67ee89714d90304bd9321f",
+   "bytes": 407884,
+   "fp": "4d1eb27b",
+   "minApp": 1
+  },
+  "tuho": {
+   "ver": 1,
+   "zip": "tuho-v1-2950f20c.zip",
+   "sha256": "2950f20c45e4cf557145c147d1bafbc817682ed90e92e9eb26addd0c3a40e3a7",
+   "bytes": 668108,
+   "fp": "a5da3b6d",
+   "minApp": 1
+  },
+  "ddakjisossaum": {
+   "ver": 1,
+   "zip": "ddakjisossaum-v1-76e07242.zip",
+   "sha256": "76e072428def185a513e9f7db6296fcce34f965006ab5494d5cebb5766a37a92",
+   "bytes": 300340,
+   "fp": "a42ab6e5",
+   "minApp": 1
+  },
+  "ddakjimatador": {
+   "ver": 1,
+   "zip": "ddakjimatador-v1-959746ea.zip",
+   "sha256": "959746eaff6eb4840c57b5e489a0d09975d00b03b96955a1e12aaca230af601b",
+   "bytes": 258452,
+   "fp": "954e3081",
+   "minApp": 1
+  }
+ }
+}
