@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "memory-cafe",
   "name": "기억의 카페",
-  "version": 11,
+  "version": 12,
   "palette": {
     "bg": "#F5EFE6",
     "accent": "#C89B7B",
