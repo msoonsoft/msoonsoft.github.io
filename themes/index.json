@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03T02:22:44.815Z",
+  "updatedAt": "2026-12-03T13:27:54.956Z",
   "themes": [
     {
       "id": "memory-cafe",
       "name": "기억의 카페",
       "tagline": "16가지 카페 주인",
-      "version": 12,
+      "version": 13,
       "sizeBytes": 8685018,
       "cover": null,
       "minAppVersionCode": 1,
