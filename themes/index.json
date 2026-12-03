@@ -1,1 +1,78 @@
-
+{
+  "schema": 1,
+  "updatedAt": "2026-12-03T02:22:44.815Z",
+  "themes": [
+    {
+      "id": "memory-cafe",
+      "name": "기억의 카페",
+      "tagline": "16가지 카페 주인",
+      "version": 11,
+      "sizeBytes": 8684970,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 1,
+      "bundled": false,
+      "homeApp": "com.msoon.memorycafe"
+    },
+    {
+      "id": "midnight-mart",
+      "name": "자정의 편의점",
+      "tagline": "새벽 두 시, 당신은 어떤 점원인가요",
+      "version": 11,
+      "sizeBytes": 7990158,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 2,
+      "bundled": true,
+      "homeApp": "com.msoon.midnightmart"
+    },
+    {
+      "id": "dusk-tarot",
+      "name": "저물녘의 타로",
+      "tagline": "16가지 점술사의 결",
+      "version": 10,
+      "sizeBytes": 5551819,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 3,
+      "bundled": false,
+      "homeApp": "com.msoon.dusktarot"
+    },
+    {
+      "id": "various-golfers",
+      "name": "이런저런 골퍼",
+      "tagline": "16가지 골퍼 성향",
+      "version": 11,
+      "sizeBytes": 7567185,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 4,
+      "bundled": false,
+      "homeApp": "com.msoon.variousgolfers"
+    },
+    {
+      "id": "guinea-pig",
+      "name": "기니피그 다이어리",
+      "tagline": "16가지 집사의 결",
+      "version": 12,
+      "sizeBytes": 6314003,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 5,
+      "bundled": false,
+      "homeApp": "com.msoon.guineapig"
+    },
+    {
+      "id": "board-game-festa",
+      "name": "보드게임 한 판",
+      "tagline": "16가지 플레이어 성향",
+      "version": 12,
+      "sizeBytes": 9021503,
+      "cover": null,
+      "minAppVersionCode": 1,
+      "order": 6,
+      "bundled": false,
+      "homeApp": "com.msoon.boardgamefesta"
+    }
+  ]
+}
