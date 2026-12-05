@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T01:40:10.745Z",
+  "updatedAt": "2026-12-05T06:09:39.093Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -81,10 +81,11 @@
       "version": 1,
       "sizeBytes": 6673632,
       "cover": "covers/photo-studio.webp",
-      "minAppVersionCode": 1,
+      "minAppVersionCode": 16,
       "order": 7,
       "bundled": false,
-      "homeApp": "com.msoon.memorycafe"
+      "homeApp": "com.msoon.memorycafe",
+      "exclusive": true
     }
   ]
 }
