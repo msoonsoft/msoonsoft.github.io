@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T02:05:18.188Z",
+  "updatedAt": "2026-12-05T01:40:10.745Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -73,6 +73,18 @@
       "order": 6,
       "bundled": false,
       "homeApp": "com.msoon.boardgamefesta"
+    },
+    {
+      "id": "photo-studio",
+      "name": "동네 사진관",
+      "tagline": "오늘은 어떤 얼굴을 남겨드릴까요",
+      "version": 1,
+      "sizeBytes": 6673632,
+      "cover": "covers/photo-studio.webp",
+      "minAppVersionCode": 1,
+      "order": 7,
+      "bundled": false,
+      "homeApp": "com.msoon.memorycafe"
     }
   ]
 }
