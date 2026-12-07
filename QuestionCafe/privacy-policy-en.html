@@ -44,7 +44,7 @@
     <div class="subtitle">Question Café (질문 카페)</div>
 
     <div class="meta">
-      <div>Effective date: December 7, 2026</div>
+      <div>Effective date: December 8, 2026</div>
       <div>Last updated: December 7, 2026</div>
       <div>Version: v1.1</div>
     </div>
@@ -56,8 +56,8 @@
 
     <div class="note">
       In short — <strong>we do not receive your information</strong> (the App only checks its version for update notices).
-      Your study records stay on your device. Only if you turn on <strong>Progress sharing</strong> in Settings yourself,
-      study summaries are sent to the address you entered (a <em>learning dashboard</em> set up by a teacher, parent or yourself).
+      Your study records stay on your device. Only if you connect under <strong>Progress sharing</strong> in Settings yourself,
+      information is sent to the address you entered (a <em>learning dashboard</em> set up by a teacher, parent or yourself), and study summaries go only when “Send study records” is on.
       The App contains no advertising, analytics or crash-reporting tools.
     </div>
 
@@ -72,14 +72,15 @@
     </ul>
 
     <h2>2. Progress sharing (optional)</h2>
-    <p>This works only after you enter an address or scan a QR code under Settings → Progress sharing and turn on sending study summaries.
+    <p>This works only after you connect by scanning a QR code or entering an address under Settings → Progress sharing. Study summaries are sent only if you also turn on “Send study records”.
     The recipient is <strong>not us</strong> but a Google Apps Script web app and Google Sheet in the Google account of the person who created that address
     (the "dashboard operator"). We have no access to this information.</p>
     <table>
-      <tr><th>Sent</th><td>Nickname, learner number, subject name and version (content fingerprint), exam date, study log summaries (date, score, grade, numbers right/wrong, time spent, results by unit, types of mistakes), repetition progress and today's workload, the list of subjects on the device, connection-check signals, and a signal when you use "Erase all records"</td></tr>
+      <tr><th>Sent when connected</th><td>Nickname, learner number, the list of subjects on the device (subject name and version/content fingerprint, exam date, subject in use), whether “Send study records” is on, connection-check signals, and a signal when you use "Erase all records" — used by the dashboard operator to recognize this device and allow subjects</td></tr>
+      <tr><th>Also sent when “Send study records” is on</th><td>Study log summaries (date, score, grade, numbers right/wrong, time spent, results by unit, types of mistakes), repetition progress and today's workload</td></tr>
       <tr><th>Never sent</th><td>Question text, the answers you chose, real name, contact details, location, photos, device identifiers, advertising ID</td></tr>
       <tr><th>Related requests</th><td>Downloading the subject list and subject files, and checking whether your nickname is already used by another phone — your nickname and learner number are included in the request address to the same dashboard.</td></tr>
-      <tr><th>How to stop</th><td>Uncheck sending or delete the address under Settings → Progress sharing.</td></tr>
+      <tr><th>How to stop</th><td>Under Settings → Progress sharing, turn off “Send study records” to stop study summaries, or tap “Disconnect” to stop sending anything.</td></tr>
     </table>
 
     <h2>3. Information we collect</h2>
@@ -124,7 +125,7 @@
     <ul>
       <li><strong>Access</strong> — see your data in the study log, progress and concept book screens.</li>
       <li><strong>Deletion</strong> — delete a subject, use "Erase all records", or uninstall the App.</li>
-      <li><strong>Stop sending</strong> — turn off progress sharing. For data already stored in a dashboard, ask the dashboard operator.</li>
+      <li><strong>Stop sending</strong> — turn off “Send study records” or tap “Disconnect”. For data already stored in a dashboard, ask the dashboard operator.</li>
     </ul>
 
     <h2>10. Children</h2>
