@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "memory-cafe",
   "name": "기억의 카페",
-  "version": 13,
+  "version": 14,
   "palette": {
     "bg": "#F5EFE6",
     "accent": "#C89B7B",
@@ -166,8 +166,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 441110,
-      "sha256": "71956fd5966a05bf63d66b485ac77fda36e67cfbf4abc85a1e60a5da21e7990a"
+      "bytes": 441014,
+      "sha256": "55a5d0df1fd3701729211b821f8836dea1fa468a532a1069a0313a6048ade194"
     },
     {
       "path": "overlays/afternoon_1.webp",
