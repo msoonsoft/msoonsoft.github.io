@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "photo-studio",
   "name": "동네 사진관",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#1C1210",
     "textBoxBg": "#F6EFE6",
@@ -159,8 +159,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 334226,
-      "sha256": "65588e343d2eaa141c4feb550eb2b884a7e86337675e9229407ba7fafe4e060d"
+      "bytes": 334278,
+      "sha256": "b1279d9da8e3b3ca89e1242ff58fb974a1d33515b2d76d7ef288d9588b225f4d"
     },
     {
       "path": "overlays/afternoon_1.webp",
