@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "midnight-mart",
   "name": "자정의 편의점",
-  "version": 11,
+  "version": 12,
   "palette": {
     "bg": "#101A1C",
     "accent": "#18A39A",
@@ -166,8 +166,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 459302,
-      "sha256": "5c7d6b2a081dcec759b849c048b0481535c619bb2569294fc18fb34dc12a2d25"
+      "bytes": 459206,
+      "sha256": "a4c54c035085987b526543350331551caab8f8db68da70b65bc85f3225452f49"
     },
     {
       "path": "overlays/afternoon_1.webp",
