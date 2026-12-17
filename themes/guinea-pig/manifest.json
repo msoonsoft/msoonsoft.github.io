@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "guinea-pig",
   "name": "기니피그 다이어리",
-  "version": 12,
+  "version": 13,
   "palette": {
     "bg": "#FBF2DF",
     "accent": "#D9915A",
@@ -166,8 +166,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 485545,
-      "sha256": "2019f366250b5076511b3857019e81ee6d93aac969af3b27163853309bf6cccf"
+      "bytes": 485496,
+      "sha256": "9970e35cd7562bfa1f97dc8fe19151e17f240bba368f2ccc82d05300598de735"
     },
     {
       "path": "overlays/afternoon_1.webp",
