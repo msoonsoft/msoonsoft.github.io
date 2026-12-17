@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dusk-tarot",
   "name": "저물녘의 타로",
-  "version": 10,
+  "version": 11,
   "palette": {
     "bg": "#2A1630",
     "accent": "#C9568A",
@@ -166,8 +166,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 443681,
-      "sha256": "8ae059c0a9d5d45bfec24b54d0fdd7d18704e005b9e3bb29bbe7d8a16d87fd26"
+      "bytes": 443585,
+      "sha256": "faedda660321e1bf41306d98f98a874577adddda330a9e14501935c64f34cab7"
     },
     {
       "path": "overlays/afternoon_1.webp",
