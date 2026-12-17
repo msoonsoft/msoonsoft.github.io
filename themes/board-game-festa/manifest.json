@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "board-game-festa",
   "name": "보드게임 한 판",
-  "version": 12,
+  "version": 13,
   "palette": {
     "bg": "#F2F0EA",
     "accent": "#D9453F",
@@ -165,8 +165,8 @@
     },
     {
       "path": "data.json",
-      "bytes": 471907,
-      "sha256": "1cebed2914d160cd54f8d35acf7f8ef26714ff11ac542ad82ec5842d323064f9"
+      "bytes": 471811,
+      "sha256": "23009c064375d717dfc81dc2680606bb76efb39d9ab44d1af02bffd00d9c029b"
     },
     {
       "path": "overlays/afternoon_1.webp",
