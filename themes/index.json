@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T18:18:12.086Z",
+  "updatedAt": "2026-12-18T03:35:32.849Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -85,6 +85,19 @@
       "order": 7,
       "bundled": false,
       "homeApp": "com.msoon.memorycafe",
+      "exclusive": true
+    },
+    {
+      "id": "cat-house",
+      "name": "고양이가 있는 집",
+      "tagline": "오늘은 어디까지 다가가도 될까요",
+      "version": 1,
+      "sizeBytes": 6860513,
+      "cover": "covers/cat-house.webp",
+      "minAppVersionCode": 16,
+      "order": 8,
+      "bundled": false,
+      "homeApp": "com.msoon.guineapig",
       "exclusive": true
     }
   ]
