@@ -1,6 +1,6 @@
 {
- "builtAt": "2026-11-29T09:29:24.722Z",
- "versionCode": 1,
+ "builtAt": "2026-12-21T13:26:37.259Z",
+ "versionCode": 2,
  "packs": {
   "mugunghwa": {
    "ver": 1,
@@ -98,6 +98,96 @@
    "bytes": 258452,
    "fp": "954e3081",
    "minApp": 1
+  },
+  "paengi": {
+   "ver": 1,
+   "zip": "paengi-v1-f22b4cd6.zip",
+   "sha256": "f22b4cd69d98a099631a115d8628b5433a9f621fabc7134eefdf0073d526bdf6",
+   "bytes": 267231,
+   "fp": "93946b72",
+   "ph": "753c1bce",
+   "minApp": 2
+  },
+  "landbounce": {
+   "ver": 1,
+   "zip": "landbounce-v1-c3924c99.zip",
+   "sha256": "c3924c9945e7853e0c3c6df83a57275659671e79b01b4919e6bad150b17214fd",
+   "bytes": 197890,
+   "fp": "3ebe3c92",
+   "ph": "6b75feaa",
+   "minApp": 2
+  },
+  "tugstake": {
+   "ver": 1,
+   "zip": "tugstake-v1-4fb72d7d.zip",
+   "sha256": "4fb72d7d80382a4e2b032a0802df16a1ca27b0e3230473eb10824d213ca01b63",
+   "bytes": 284837,
+   "fp": "8101e24f",
+   "ph": "95dadc5a",
+   "minApp": 2
+  },
+  "landpath": {
+   "ver": 1,
+   "zip": "landpath-v1-630c1656.zip",
+   "sha256": "630c1656d0e54f4a0964435bca220238467ebc9a77b9f30c8d9f3ac6496a57de",
+   "bytes": 186037,
+   "fp": "9ce46a79",
+   "ph": "091c66c9",
+   "minApp": 2
+  },
+  "dohyofreeze": {
+   "ver": 1,
+   "zip": "dohyofreeze-v1-7343cd7a.zip",
+   "sha256": "7343cd7aa8f0ff2f4993249a8aa8ddbf61b43c41430eb69a545f6cb4b96a2819",
+   "bytes": 165615,
+   "fp": "b70c0e0a",
+   "ph": "3b8568a1",
+   "minApp": 2
+  },
+  "tuhotiebreak": {
+   "ver": 1,
+   "zip": "tuhotiebreak-v1-9cb0e4a9.zip",
+   "sha256": "9cb0e4a903eabdfa0c4bdc2eacb61552ffbaaa2638c8c4092a326f9e524826f3",
+   "bytes": 202208,
+   "fp": "70aaa299",
+   "ph": "7f86fe43",
+   "minApp": 2
+  },
+  "mugunghwabrace": {
+   "ver": 1,
+   "zip": "mugunghwabrace-v1-9dcf8b06.zip",
+   "sha256": "9dcf8b06506e40b0558549944d6a7ac208575a65f5a3fa7dbf4f4a4fdd495b4b",
+   "bytes": 249949,
+   "fp": "4500775a",
+   "ph": "cfe67c58",
+   "minApp": 2
+  },
+  "landcorner": {
+   "ver": 1,
+   "zip": "landcorner-v1-423c9066.zip",
+   "sha256": "423c90660661ce91e106172259092cdb4d58f390e54b148fe8cf51000a44017e",
+   "bytes": 124134,
+   "fp": "7bc3da9a",
+   "ph": "6a3e368d",
+   "minApp": 2
+  },
+  "dohyotug": {
+   "ver": 1,
+   "zip": "dohyotug-v1-7dc749d0.zip",
+   "sha256": "7dc749d045d153dcd9aef77a4220ee0ca99dd5ec7777452d1c9c48ced0423406",
+   "bytes": 157577,
+   "fp": "652f3f48",
+   "ph": "53caba48",
+   "minApp": 2
+  },
+  "mugunghwatwentyone": {
+   "ver": 1,
+   "zip": "mugunghwatwentyone-v1-60095dd0.zip",
+   "sha256": "60095dd045a101386c6ee8a9bd79427e3dd680405e663590b955ecbcd7f673b4",
+   "bytes": 187281,
+   "fp": "53acc276",
+   "ph": "134913b9",
+   "minApp": 2
   }
  }
 }
