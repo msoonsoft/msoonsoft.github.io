@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T03:35:32.849Z",
+  "updatedAt": "2026-12-22T12:52:28.198Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -96,6 +96,19 @@
       "cover": "covers/cat-house.webp",
       "minAppVersionCode": 16,
       "order": 8,
+      "bundled": false,
+      "homeApp": "com.msoon.guineapig",
+      "exclusive": true
+    },
+    {
+      "id": "walk-service",
+      "name": "산책 다녀올게요",
+      "tagline": "오늘 이 아이는 어디까지 걷고 싶을까요",
+      "version": 1,
+      "sizeBytes": 8897062,
+      "cover": "covers/walk-service.webp",
+      "minAppVersionCode": 16,
+      "order": 9,
       "bundled": false,
       "homeApp": "com.msoon.guineapig",
       "exclusive": true
