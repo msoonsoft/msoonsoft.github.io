@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T12:52:28.198Z",
+  "updatedAt": "2026-12-24T08:38:10.166Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -111,6 +111,58 @@
       "order": 9,
       "bundled": false,
       "homeApp": "com.msoon.guineapig",
+      "exclusive": true
+    },
+    {
+      "id": "observatory",
+      "name": "별자리 관측소",
+      "tagline": "오늘 밤은 무엇을 보여드릴까요",
+      "version": 1,
+      "sizeBytes": 7400283,
+      "cover": "covers/observatory.webp",
+      "minAppVersionCode": 16,
+      "order": 10,
+      "bundled": false,
+      "homeApp": "com.msoon.dusktarot",
+      "exclusive": true
+    },
+    {
+      "id": "dream-reader",
+      "name": "꿈 해몽소",
+      "tagline": "간밤엔 어떤 꿈을 꾸셨나요",
+      "version": 1,
+      "sizeBytes": 5594310,
+      "cover": "covers/dream-reader.webp",
+      "minAppVersionCode": 16,
+      "order": 11,
+      "bundled": false,
+      "homeApp": "com.msoon.dusktarot",
+      "exclusive": true
+    },
+    {
+      "id": "escape-room",
+      "name": "방탈출 60분",
+      "tagline": "언제 열어주고, 언제 기다리시겠어요",
+      "version": 1,
+      "sizeBytes": 5550176,
+      "cover": "covers/escape-room.webp",
+      "minAppVersionCode": 16,
+      "order": 12,
+      "bundled": false,
+      "homeApp": "com.msoon.boardgamefesta",
+      "exclusive": true
+    },
+    {
+      "id": "night-radio",
+      "name": "심야 라디오",
+      "tagline": "오늘 밤은 어디까지 읽어드릴까요",
+      "version": 1,
+      "sizeBytes": 4324655,
+      "cover": "covers/night-radio.webp",
+      "minAppVersionCode": 16,
+      "order": 13,
+      "bundled": false,
+      "homeApp": "com.msoon.midnightmart",
       "exclusive": true
     }
   ]
