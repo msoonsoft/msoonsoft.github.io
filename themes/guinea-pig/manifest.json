@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "guinea-pig",
   "name": "기니피그 다이어리",
-  "version": 13,
+  "version": 14,
   "palette": {
     "bg": "#FBF2DF",
     "accent": "#D9915A",
@@ -61,9 +61,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1100846,
+      "sha256": "be5bde1cd94f6503fcfc15adc3a5a83b569d3be18688e7eb7421100fb2356741"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 172744,

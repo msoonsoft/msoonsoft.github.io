@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "walk-service",
   "name": "산책 다녀올게요",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#E4E8DC",
     "textBoxBg": "#FBFAF4",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 942423,
+      "sha256": "4ec160643635c932ad65aa86d8565825f7d737e23edb6828d11f9d307b4d6ace"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 182280,

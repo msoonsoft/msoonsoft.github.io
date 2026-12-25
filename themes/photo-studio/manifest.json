@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "photo-studio",
   "name": "동네 사진관",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#1C1210",
     "textBoxBg": "#F6EFE6",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1100791,
+      "sha256": "248f4fd5bd1b40492c14d58f4e4fd5b082f5a701fe9361fed3ea0ce6f2cdaeb8"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 165894,

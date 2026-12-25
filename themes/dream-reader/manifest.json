@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dream-reader",
   "name": "꿈 해몽소",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#EDE9F3",
     "textBoxBg": "#FDFBFF",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 960291,
+      "sha256": "18b158ed99d03b5fa462b3953a7b61f911fda1c5ac90843e8c5e9648ddf52e8f"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 106574,

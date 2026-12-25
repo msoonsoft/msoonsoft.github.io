@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "various-golfers",
   "name": "이런저런 골퍼",
-  "version": 12,
+  "version": 13,
   "palette": {
     "bg": "#EAF2E2",
     "accent": "#4E8C3F",
@@ -60,9 +60,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 983424,
+      "sha256": "2e3f5f2f8d5541d01455f68428e86a4087b9987085d854be97e90a873a82308f"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 124410,

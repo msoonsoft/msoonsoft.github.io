@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "escape-room",
   "name": "방탈출 60분",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#101A14",
     "textBoxBg": "#ECF2EA",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 883928,
+      "sha256": "a442bd119057423a173189e01f8916992a84cc873d0c375248016b05f17dbde7"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 146724,

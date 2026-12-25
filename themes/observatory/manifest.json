@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "observatory",
   "name": "별자리 관측소",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#10142B",
     "textBoxBg": "#EDEFF8",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1021324,
+      "sha256": "eaf0faf33c5d50dfcb01c027028155fc4f2284c6c4456dd65b33a07001a000ab"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 132492,

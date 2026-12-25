@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "cat-house",
   "name": "고양이가 있는 집",
-  "version": 1,
+  "version": 2,
   "palette": {
     "bg": "#121A2A",
     "textBoxBg": "#EFF2F8",
@@ -54,9 +54,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 908680,
+      "sha256": "cf1cc0839eabcac315ce3f8b9cc56875e0601d9a71ae20bbd5a47cffc5112759"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 111376,

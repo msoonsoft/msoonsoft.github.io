@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "board-game-festa",
   "name": "보드게임 한 판",
-  "version": 13,
+  "version": 14,
   "palette": {
     "bg": "#F2F0EA",
     "accent": "#D9453F",
@@ -60,9 +60,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 951177,
+      "sha256": "d828510e46910625d9aa995a65168a35807be19d1c436ae65a7f8af99806a8e8"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 240192,

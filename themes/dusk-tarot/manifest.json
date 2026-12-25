@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dusk-tarot",
   "name": "저물녘의 타로",
-  "version": 11,
+  "version": 12,
   "palette": {
     "bg": "#2A1630",
     "accent": "#C9568A",
@@ -61,9 +61,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1021469,
+      "sha256": "3c6895b2fbde74aea3c2a73847f1d28898d8f2be280a49ac620d04468f31429f"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 65364,

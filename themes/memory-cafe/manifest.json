@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "memory-cafe",
   "name": "기억의 카페",
-  "version": 14,
+  "version": 15,
   "palette": {
     "bg": "#F5EFE6",
     "accent": "#C89B7B",
@@ -61,9 +61,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 976410,
+      "sha256": "cfaf5823f56865108b8f2fab78f0c6d06c811c5acd3c0eb25410ca91f6b88066"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 147276,

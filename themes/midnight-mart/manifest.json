@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "midnight-mart",
   "name": "자정의 편의점",
-  "version": 12,
+  "version": 13,
   "palette": {
     "bg": "#101A1C",
     "accent": "#18A39A",
@@ -61,9 +61,16 @@
   "variantsPerSlot": 4,
   "contentModel": "guests120",
   "audio": {
-    "bgm": []
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
   },
   "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1089646,
+      "sha256": "c3a44e8692c7dc9f2c7f3b3d2103b33d0fb89448611f74a41108adab27daef46"
+    },
     {
       "path": "backgrounds/counter_1.webp",
       "bytes": 239438,
