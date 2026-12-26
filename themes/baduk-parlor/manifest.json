@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "baduk-parlor",
   "name": "동네 기원",
-  "version": 3,
+  "version": 4,
   "palette": {
     "bg": "#E0DDD6",
     "textBoxBg": "#F9F7F1",
@@ -61,8 +61,8 @@
   "files": [
     {
       "path": "audio/bgm-main.opus",
-      "bytes": 1058643,
-      "sha256": "26dcc3ddfda535df287b6e0b798909410f064381702d89df162efaecbe69ba95"
+      "bytes": 1091859,
+      "sha256": "cb043da030d39f3bb015b412000505ed97eee11e809f9f76703a88deb62e8471"
     },
     {
       "path": "backgrounds/counter_1.webp",
