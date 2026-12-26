@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T08:37:50.955Z",
+  "updatedAt": "2026-12-26T15:07:39.791Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -221,8 +221,8 @@
       "id": "baduk-parlor",
       "name": "동네 기원",
       "tagline": "오늘은 누구와 붙여드릴까요",
-      "version": 3,
-      "sizeBytes": 6220209,
+      "version": 4,
+      "sizeBytes": 6253425,
       "cover": "covers/baduk-parlor.webp",
       "minAppVersionCode": 16,
       "order": 18,
