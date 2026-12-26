@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T00:46:48.140Z",
+  "updatedAt": "2026-12-26T08:37:50.955Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -163,6 +163,71 @@
       "order": 13,
       "bundled": false,
       "homeApp": "com.msoon.midnightmart",
+      "exclusive": true
+    },
+    {
+      "id": "trial-shift",
+      "name": "하루만 해보는 일",
+      "tagline": "오늘 하루, 어디까지 맡겨드릴까요",
+      "version": 2,
+      "sizeBytes": 10203626,
+      "cover": "covers/trial-shift.webp",
+      "minAppVersionCode": 16,
+      "order": 14,
+      "bundled": false,
+      "homeApp": "com.msoon.midnightmart",
+      "exclusive": true
+    },
+    {
+      "id": "mountain-lodge",
+      "name": "산장의 하룻밤",
+      "tagline": "문을 두드리는 사람을, 어디까지 들이시겠어요",
+      "version": 2,
+      "sizeBytes": 9692009,
+      "cover": "covers/mountain-lodge.webp",
+      "minAppVersionCode": 16,
+      "order": 15,
+      "bundled": false,
+      "homeApp": "com.msoon.variousgolfers",
+      "exclusive": true
+    },
+    {
+      "id": "dawn-pier",
+      "name": "새벽 낚시터",
+      "tagline": "아무 말 없이 나란히 앉는 네 시간",
+      "version": 2,
+      "sizeBytes": 6850058,
+      "cover": "covers/dawn-pier.webp",
+      "minAppVersionCode": 16,
+      "order": 16,
+      "bundled": false,
+      "homeApp": "com.msoon.variousgolfers",
+      "exclusive": true
+    },
+    {
+      "id": "hair-salon",
+      "name": "동네 미용실",
+      "tagline": "오늘은 어떤 얼굴로 나가실까요",
+      "version": 2,
+      "sizeBytes": 5495190,
+      "cover": "covers/hair-salon.webp",
+      "minAppVersionCode": 16,
+      "order": 17,
+      "bundled": false,
+      "homeApp": "com.msoon.memorycafe",
+      "exclusive": true
+    },
+    {
+      "id": "baduk-parlor",
+      "name": "동네 기원",
+      "tagline": "오늘은 누구와 붙여드릴까요",
+      "version": 3,
+      "sizeBytes": 6220209,
+      "cover": "covers/baduk-parlor.webp",
+      "minAppVersionCode": 16,
+      "order": 18,
+      "bundled": false,
+      "homeApp": "com.msoon.boardgamefesta",
       "exclusive": true
     }
   ]

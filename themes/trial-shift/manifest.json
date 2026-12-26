@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "id": "trial-shift",
+  "name": "하루만 해보는 일",
+  "version": 2,
+  "palette": {
+    "bg": "#E8E9F5",
+    "textBoxBg": "#FCFCFF",
+    "textDark": "#1F1F3A",
+    "accent": "#3A3AB8",
+    "highlight": "#C24A14",
+    "chart": "#3A3AB8",
+    "sigil": "#1E1E66",
+    "shareFrame": "#3A3AB8",
+    "pillarbox": "#101028"
+  },
+  "speakerColors": {},
+  "slots": {
+    "backgrounds": [
+      "counter",
+      "window",
+      "shelf",
+      "exterior",
+      "mood"
+    ],
+    "overlays": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "results": [
+      "INTJ",
+      "INTP",
+      "ENTJ",
+      "ENTP",
+      "INFJ",
+      "INFP",
+      "ENFJ",
+      "ENFP",
+      "ISTJ",
+      "ISFJ",
+      "ESTJ",
+      "ESFJ",
+      "ISTP",
+      "ISFP",
+      "ESTP",
+      "ESFP"
+    ],
+    "guestCard": [
+      "story",
+      "incident"
+    ]
+  },
+  "variantsPerSlot": 4,
+  "contentModel": "guests120",
+  "audio": {
+    "bgm": [
+      "audio/bgm-main.opus"
+    ]
+  },
+  "files": [
+    {
+      "path": "audio/bgm-main.opus",
+      "bytes": 1003873,
+      "sha256": "2fc5d475767b2740f6f1b5dfa6fa91f8bcfcc5483985db3d55bcca9e385f4cc7"
+    },
+    {
+      "path": "backgrounds/counter_1.webp",
+      "bytes": 211050,
+      "sha256": "75ccf89c35a402453289c7da1484258c207cf120c632ddeaf1217916483389c3"
+    },
+    {
+      "path": "backgrounds/counter_2.webp",
+      "bytes": 147198,
+      "sha256": "819cc654211cd1dfceac15b3a5a23299550af15414d37b2bc34675fbd2d5acee"
+    },
+    {
+      "path": "backgrounds/counter_3.webp",
+      "bytes": 170976,
+      "sha256": "df8db69243c437050e76817e8c6b3167758242dfa2003da2b6f4011c611d7f78"
+    },
+    {
+      "path": "backgrounds/counter_4.webp",
+      "bytes": 145468,
+      "sha256": "1dc09f10742a10da38b73eb7e762e09efa4938f8dfe4101c8401d4b16cff3e2b"
+    },
+    {
+      "path": "backgrounds/exterior_1.webp",
+      "bytes": 273770,
+      "sha256": "f730c144afac4b8d65a0a3d513055c42b035101d0e4963c87a38862e6378b43c"
+    },
+    {
+      "path": "backgrounds/exterior_2.webp",
+      "bytes": 239380,
+      "sha256": "136ffaca03db0a443df9ee1c1290572f397cdddca573a2e7406f26397c4c5ea1"
+    },
+    {
+      "path": "backgrounds/exterior_3.webp",
+      "bytes": 220848,
+      "sha256": "86dea210d2683791464b0ecf92b313dc0bb103454bd33dd43009113d35113147"
+    },
+    {
+      "path": "backgrounds/exterior_4.webp",
+      "bytes": 220154,
+      "sha256": "f8dda6dabbd990d7353fa02da7e45f5712e39ccb3850d5a6a5d55d120478e2d3"
+    },
+    {
+      "path": "backgrounds/mood_1.webp",
+      "bytes": 203884,
+      "sha256": "0f541dffc4680660c2c552a42d12cbd7df429308209f1d8c5d55be8045cb5049"
+    },
+    {
+      "path": "backgrounds/mood_2.webp",
+      "bytes": 243882,
+      "sha256": "6de0092b51c4a02d4af6c54a674d518a7a630258fe533585ac9aabcee806a797"
+    },
+    {
+      "path": "backgrounds/mood_3.webp",
+      "bytes": 242072,
+      "sha256": "6c7c86958a37caa04d78e28249ad8013a07b819aea82342fd5188cd510c63560"
+    },
+    {
+      "path": "backgrounds/mood_4.webp",
+      "bytes": 210196,
+      "sha256": "8ef2d7b3800ea9619c48d55884e50d0a79d87f188fc00e8dd8605e9495b86b0a"
+    },
+    {
+      "path": "backgrounds/shelf_1.webp",
+      "bytes": 227730,
+      "sha256": "842d61249dadd92073b38648a6bc5c035b01517a673fbd653e5d3020b5494a10"
+    },
+    {
+      "path": "backgrounds/shelf_2.webp",
+      "bytes": 245936,
+      "sha256": "bfaa28b8b8e558b3cc6b9b6f302cb21f57f3d44b1941be4e2501e78421bc5f8c"
+    },
+    {
+      "path": "backgrounds/shelf_3.webp",
+      "bytes": 239730,
+      "sha256": "aec8906a9e2fcbb898d2155985adac4afd5c66336dde16aa1aa2036f20b15450"
+    },
+    {
+      "path": "backgrounds/shelf_4.webp",
+      "bytes": 216574,
+      "sha256": "474669bed7fcb2586d32c6281e56f173d761d8e0af53c3c54240819c3e73e434"
+    },
+    {
+      "path": "backgrounds/window_1.webp",
+      "bytes": 198862,
+      "sha256": "e075a22d1daeccea8a26e1753e2ca67ba6fbbcb6c9a4916dd57582eab899ae22"
+    },
+    {
+      "path": "backgrounds/window_2.webp",
+      "bytes": 178766,
+      "sha256": "9a41572516fd1d4ec0b0e088bbece89a11d0c58b976d4c02e57cbbf3559a7cda"
+    },
+    {
+      "path": "backgrounds/window_3.webp",
+      "bytes": 197682,
+      "sha256": "292862045fe4172d5fa281a2902ceabbaf2d1d4a5d106dafc1bff60bbf7774c2"
+    },
+    {
+      "path": "backgrounds/window_4.webp",
+      "bytes": 160646,
+      "sha256": "62da1b1ada5f5d9f24b79f53ac92cafd340f32f653d0f2f61f91cdbcb868a6cd"
+    },
+    {
+      "path": "data.json",
+      "bytes": 318875,
+      "sha256": "aa9a1601e6d67a41362e0044469bddb1f01a9e813430610dbeff3a26a2fa8797"
+    },
+    {
+      "path": "overlays/afternoon_1.webp",
+      "bytes": 15140,
+      "sha256": "494f092308047d282a54eb35e02d89fd8ce18ae1f15129a15d6cb547023d6df6"
+    },
+    {
+      "path": "overlays/afternoon_2.webp",
+      "bytes": 5518,
+      "sha256": "58fc527fdd67a9a7ce8bd96fcc59b427618bccb61343acb93960f8653287a9c5"
+    },
+    {
+      "path": "overlays/afternoon_3.webp",
+      "bytes": 16556,
+      "sha256": "342dad4e4fc4c651e6911f0847ccf4fc4475c66d4377668f22ad656b6e875b65"
+    },
+    {
+      "path": "overlays/afternoon_4.webp",
+      "bytes": 6972,
+      "sha256": "4b9dae2fb82102dceb342bd52944742e9dd40b40184bf6f8a3fd3b1682a37caa"
+    },
+    {
+      "path": "overlays/evening_1.webp",
+      "bytes": 7300,
+      "sha256": "e053722492e3cfd2939b7c40a01cb4b289991ac1bd07ea33f912849dd62c4f7b"
+    },
+    {
+      "path": "overlays/evening_2.webp",
+      "bytes": 5836,
+      "sha256": "dabdc70f544bad4c82cd00bdebbf6e17b56cf77d4a4f0ebfb91a4698d68227ff"
+    },
+    {
+      "path": "overlays/evening_3.webp",
+      "bytes": 5400,
+      "sha256": "5baa9cfecd784e39b335ce587b5faf0fafe9c7c38cc1d18e124a9456d1f63b15"
+    },
+    {
+      "path": "overlays/evening_4.webp",
+      "bytes": 6386,
+      "sha256": "af2f9ddfd5140c2d7df2835d337b9e29804623ed9d733dace930a5922ed8a81e"
+    },
+    {
+      "path": "overlays/morning_1.webp",
+      "bytes": 10226,
+      "sha256": "487388c22a8027cc2a1335eac362113300d0ca0edbf5fc55b7bd228a65187eb7"
+    },
+    {
+      "path": "overlays/morning_2.webp",
+      "bytes": 7854,
+      "sha256": "1f192527d315abf18d897355f47a7af47aeee434e2f7f7f1eabfb3244485ad6b"
+    },
+    {
+      "path": "overlays/morning_3.webp",
+      "bytes": 5854,
+      "sha256": "df6a3bf2973586b7600a629f7db7dd57cf7cc62929371a6830999a91ae55d348"
+    },
+    {
+      "path": "overlays/morning_4.webp",
+      "bytes": 12394,
+      "sha256": "cac1bed8346ee91410616dc1514b52c40ae7aac177c3eba1d16c0e319fe700cd"
+    },
+    {
+      "path": "results/result-ENFJ.webp",
+      "bytes": 286280,
+      "sha256": "3d5219ae98457566bf5b1c47f783a61ebd69749b60fb01e42114ddc013f8da68"
+    },
+    {
+      "path": "results/result-ENFP.webp",
+      "bytes": 304578,
+      "sha256": "59cef65407e5e2a083a2c1d2849bc21ef89c552a1fb30e6c8b5dc990da8e2efb"
+    },
+    {
+      "path": "results/result-ENTJ.webp",
+      "bytes": 267452,
+      "sha256": "c15cb3b9941e4708c495441d8a7ebd186343720c7e17affdb3e6fb106ef8a335"
+    },
+    {
+      "path": "results/result-ENTP.webp",
+      "bytes": 287988,
+      "sha256": "c841103696d4d7477cd0c2dbe28923fd0a05db0a079991398d30e7ef2294595b"
+    },
+    {
+      "path": "results/result-ESFJ.webp",
+      "bytes": 300552,
+      "sha256": "fc2e3ce89862c53600903627a428a3c1547e3a68106ded5bf85e46485b208e01"
+    },
+    {
+      "path": "results/result-ESFP.webp",
+      "bytes": 315242,
+      "sha256": "acdcee2f720380d05f596af65de4373df4b56a730236111f84a8dc9247edda07"
+    },
+    {
+      "path": "results/result-ESTJ.webp",
+      "bytes": 239696,
+      "sha256": "443dffb3202bdfda9e1874c114574594e942dc80455f5b73ca2630187bc0019e"
+    },
+    {
+      "path": "results/result-ESTP.webp",
+      "bytes": 279672,
+      "sha256": "567348b7319a556f20ea57c0e3b6edf3937981ebfc34837a358422f420508aec"
+    },
+    {
+      "path": "results/result-INFJ.webp",
+      "bytes": 262254,
+      "sha256": "0fc007cb48cb5b2b0393f16b33f94702758e8ac0c630990206f55c1fe682ea26"
+    },
+    {
+      "path": "results/result-INFP.webp",
+      "bytes": 283864,
+      "sha256": "65253e15f81a9df98d2c9aab68fe547a9bc8bdd990b7e358e4a6b492f047fc0f"
+    },
+    {
+      "path": "results/result-INTJ.webp",
+      "bytes": 262692,
+      "sha256": "7169d30f1806e3cbc69fd2ec37a3ea598dc5b1af47c7f04d84b65aeb6733b17c"
+    },
+    {
+      "path": "results/result-INTP.webp",
+      "bytes": 259788,
+      "sha256": "9bba91366536e26e447d8ce1530fe703856f7f47dc9c288c2acae1e65c5faa1e"
+    },
+    {
+      "path": "results/result-ISFJ.webp",
+      "bytes": 279510,
+      "sha256": "9b03a393397b6d2b9943fce6d623061364d027ec2a88c9120936d3e71bc982ce"
+    },
+    {
+      "path": "results/result-ISFP.webp",
+      "bytes": 283708,
+      "sha256": "337d6100e7042737b9e8fa3d716506446c8b709491c64f5f51355eaed33d5800"
+    },
+    {
+      "path": "results/result-ISTJ.webp",
+      "bytes": 259412,
+      "sha256": "612b19462e68fc44f8fefd9dcf423c5b67418d39ba0e017663d7153ef3d05815"
+    },
+    {
+      "path": "results/result-ISTP.webp",
+      "bytes": 274688,
+      "sha256": "72dad41e6b23a7d3b7ecd89f2bd9d13f0ce7a22e3c885eb685a23c98ad233689"
+    },
+    {
+      "path": "ui/incident.webp",
+      "bytes": 77960,
+      "sha256": "8ea54b8421705ac55edfeec6e9295aef73f8697fab0b82da46190be8b9f7da34"
+    },
+    {
+      "path": "ui/story.webp",
+      "bytes": 55302,
+      "sha256": "a223210bff237bad75025fb43b3f79c69dee785600c96ebb09ebb6467a2fdb51"
+    }
+  ]
+}
