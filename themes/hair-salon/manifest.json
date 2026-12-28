@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "hair-salon",
   "name": "동네 미용실",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#F3EEF7",
     "textBoxBg": "#FDFBFD",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 379373,
-      "sha256": "0aa5cee81cac45060bcb5714d0e22502a2d798c0e2770180d2ff1d74890ed07c"
+      "sha256": "2e4810bda2c3480c2dc8eed10e97a7d273115a6e8647acbf408e47a74cceba7a"
     },
     {
       "path": "overlays/afternoon_1.webp",

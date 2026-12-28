@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "observatory",
   "name": "별자리 관측소",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#10142B",
     "textBoxBg": "#EDEFF8",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 394249,
-      "sha256": "d739cf26cbe4e25dffae2b86577391eea02a33308c2c242d4d00938af88276aa"
+      "sha256": "5bc03ec6f902c6adf62e0810c3399cf1a32aa34e036a5d9f032f5736042592d2"
     },
     {
       "path": "overlays/afternoon_1.webp",

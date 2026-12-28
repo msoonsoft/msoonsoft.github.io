@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "walk-service",
   "name": "산책 다녀올게요",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#E4E8DC",
     "textBoxBg": "#FBFAF4",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 324142,
-      "sha256": "f92fa0b887fc7764b176a776e2c77cdc6491f7a8a233bb5357e34595249afcce"
+      "sha256": "34274a84320cc2a7660f827ddb7e992a06d3f536332b4084f8701dbabd990d51"
     },
     {
       "path": "overlays/afternoon_1.webp",

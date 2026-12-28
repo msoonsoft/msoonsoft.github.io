@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "night-radio",
   "name": "심야 라디오",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#161810",
     "textBoxBg": "#F2EEE0",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 290603,
-      "sha256": "28ee7355fb9a5b5238807003d8b730d7103fde25c280c8c7b4d063ca77ea00d4"
+      "sha256": "2c5ad54985d2eedef37bda27089861060aefb37170e3b33d20270422796c4fe3"
     },
     {
       "path": "overlays/afternoon_1.webp",

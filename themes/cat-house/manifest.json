@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "cat-house",
   "name": "고양이가 있는 집",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#121A2A",
     "textBoxBg": "#EFF2F8",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 331891,
-      "sha256": "b2abeb171eec415e75ecd6aa74cdcf557492709af75bf560d044961110cba4e3"
+      "sha256": "03556de73d35c066e1746e4ba5bea6cad210df48be7bf9820e86670bb2254c37"
     },
     {
       "path": "overlays/afternoon_1.webp",
