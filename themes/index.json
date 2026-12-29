@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T14:32:46.548Z",
+  "updatedAt": "2026-12-29T02:51:15.414Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -143,7 +143,7 @@
       "id": "escape-room",
       "name": "방탈출 60분",
       "tagline": "언제 열어주고, 언제 기다리시겠어요",
-      "version": 2,
+      "version": 3,
       "sizeBytes": 6434104,
       "cover": "covers/escape-room.webp",
       "minAppVersionCode": 16,
