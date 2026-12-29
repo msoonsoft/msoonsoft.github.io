@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T02:51:15.414Z",
+  "updatedAt": "2026-12-29T04:51:03.570Z",
   "themes": [
     {
       "id": "memory-cafe",
@@ -78,7 +78,7 @@
       "id": "photo-studio",
       "name": "동네 사진관",
       "tagline": "오늘은 어떤 얼굴을 남겨드릴까요",
-      "version": 3,
+      "version": 4,
       "sizeBytes": 7774475,
       "cover": "covers/photo-studio.webp",
       "minAppVersionCode": 16,
