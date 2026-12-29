@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "escape-room",
   "name": "방탈출 60분",
-  "version": 2,
+  "version": 3,
   "palette": {
     "bg": "#101A14",
     "textBoxBg": "#ECF2EA",
@@ -167,7 +167,7 @@
     {
       "path": "data.json",
       "bytes": 382334,
-      "sha256": "cbe1afababde9f98f63851e5fde6895fec4f12618b0238a637ffc018d7768f05"
+      "sha256": "62baf301e635ad34a10c463a3a3083af743a66c87bf0f9fc2db478495b7591c5"
     },
     {
       "path": "overlays/afternoon_1.webp",
